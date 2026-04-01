@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "web-app-builder",
+  "version": "3.0.0",
+  "description": "Harness 多智能体 Web 应用构建插件 v3。Command 以 claude -p 调度独立进程，Spring Boot 3 + React 18 + SQLite，Playwright 真实端到端测试。",
+  "owner": {
+    "name": "Your Team",
+    "email": "team@example.com"
+  },
+  "plugins": [
+    {
+      "name": "web-app-builder",
+      "description": "Harness 多智能体 Web 应用自动构建",
+      "version": "3.0.0",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "web-app-builder",
+  "version": "3.0.0",
+  "description": "Harness 多智能体 Web 应用构建插件 v3。Command 作为 Harness 主控，以 claude -p 独立进程调度各智能体。技术栈固定：Spring Boot 3 后端 + React 前端，内嵌 SQLite，无外部依赖。",
+  "author": {
+    "name": "Your Team",
+    "email": "team@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["web", "fullstack", "multi-agent", "harness", "spring-boot", "react"],
+  "commands": [
+    "./commands/build-app.md",
+    "./commands/build-status.md",
+    "./commands/build-revert.md",
+    "./commands/build-resume.md"
+  ],
+  "agents": [
+    "./agents/01-planner.md",
+    "./agents/02-architect.md",
+    "./agents/03-decomposer.md",
+    "./agents/04-developer.md",
+    "./agents/05-reviewer.md",
+    "./agents/06-acceptor.md"
+  ],
+  "skills": [
+    "./skills/web-app-builder/SKILL.md"
+  ],
+  "hooks": "./hooks/hooks.json"
+}

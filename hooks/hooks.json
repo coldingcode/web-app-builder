@@ -1,0 +1,13 @@
+{
+  "PostToolUse": [
+    {
+      "matcher": "Write|Edit",
+      "hooks": [
+        {
+          "type": "prompt",
+          "prompt": "如果刚才写入的文件是 .web-app-builder/feature_list.json，请立即验证：\n1. 文件是有效 JSON\n2. 没有删除任何条目（条目数量不能减少）\n3. 除 passes 和 sprint 字段外，其他字段未被修改\n如发现问题立即报告。其他文件忽略此检查。"
+        }
+      ]
+    }
+  ]
+}
