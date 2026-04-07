@@ -1,5 +1,7 @@
 # Web App Builder v3
 
+[english](./README_en.md)
+
 Harness 多智能体 Web 应用构建插件。**Command 作为 Harness 主控，以 `claude -p` 独立进程调度智能体。** 技术栈固定：Spring Boot 3 + SQLite（后端）、React 18 + Vite（前端），无任何外部依赖。
 
 ---
